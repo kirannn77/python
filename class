@@ -1,0 +1,11 @@
+class rectangle:
+    def __init__(s):
+        s.l=int(input("enter the length:"))
+        s.b=int(input("enter the breadth:"))
+    def area(s):
+        print("area of rectangle=",s.l*s.b)
+    def perimeter(s):
+        print("perimeter of rectangle=",2*(s.l+s.b))
+obj=rectangle()
+obj.area()
+obj.perimeter()
